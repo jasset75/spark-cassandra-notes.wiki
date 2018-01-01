@@ -1,4 +1,4 @@
-# Setting Up the Environment
+# Setting up the Environment
 
 ## Description
 
@@ -52,7 +52,7 @@ tar xvf spark-2.2.1-bin-hadoop2.7.tgz
 sudo mv spark-2.2.1-bin-hadoop2.7 /usr/local/spark-2.2.1
 ```
 
-## añadir al path
+## adding to path
 echo "export SPARK_HOME=/usr/local/spark-2.2.1"
 echo "export PATH=\$PATH:\$SPARK_HOME/bin" >> ~/.bashrc
 ```
@@ -65,7 +65,7 @@ $ virtualenv -p `which python3` pyspark
 $ source ./pyspark/bin/activate
 ``` 
 
-## Jupyter
+## Jupyter (if necessary)
 $pip install findspark
 $pip install jupyter
 
@@ -88,9 +88,11 @@ dependencies; in this case Datastax Cassandra Conector, previously compiled.
 $ cp ~/spark-cassandra-connector/spark-cassandra-connector/target/full/scala-2.11/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar /usr/local/spark-2.2.1/jars/
 ```
 
-spark-shell --jars $SPARK_HOME/jars/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar
+```sh
+$ spark-shell --jars $SPARK_HOME/jars/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar
+```
 
-> if shell is running, stop it
+shell commands
 
 ```scala
 sc.stop

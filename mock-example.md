@@ -6,8 +6,7 @@ Path: [/examples/mock-example](https://github.com/jasset75/spark-cassandra-notes
 
 This example has two parts:
 
-* load data into cassandra table
-
+### 1. Load data into cassandra table
 
 > This Script load generated mock data into Cassandra "examples" keyspace and table "mock-data"
 
@@ -37,3 +36,18 @@ I've choosed a set of frequently used types:
 + **image** a fake image URL with different sizes
 
 [More details](https://www.mockaroo.com/b085ea10)
+
+> Virtualenv is highly recommended to follow the examples
+- If the cassandra virtualenv is not ok
+
+```sh
+$ virtualenv -p $PYTHON_HOME/python3.5 cassandra
+$ source $VIRTUALENVS_HOME/cassandra/bin/activate
+```
+
+- Script execution
+```sh
+(cassandra) $ cd ~/spark-cassandra-notes/examples/mock-example/py-upload
+(cassandra) $ pip install -r requirements.txt
+(cassandra) $ python3 
+``` 

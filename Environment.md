@@ -1,4 +1,4 @@
-# Setting Up the Environment
+# Setting up the Environment
 
 ## Description
 

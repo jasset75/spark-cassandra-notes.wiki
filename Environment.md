@@ -81,12 +81,16 @@ $ ./sbt/sbt -Dscala-2.11=true assembly
 
 ## spark-shell environment
 
+Most times Spark Shell is used in interactive mode. Spark Shell need load jars with
+dependencies; in this case Datastax Cassandra Conector, previously compiled.
+
 ```sh
 $ cp ~/spark-cassandra-connector/spark-cassandra-connector/target/full/scala-2.11/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar /usr/local/spark-2.2.1/jars/
 ```
 
-> if shell is running, stop it
 spark-shell --jars $SPARK_HOME/jars/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar
+
+> if shell is running, stop it
 
 ```scala
 sc.stop
@@ -97,4 +101,15 @@ import org.apache.spark.SparkConf
 
 val conf = new SparkConf(true).set("spark.cassandra.connection.host", "localhost")
 val sc = new SparkContext(conf)
+```
+
+## spark-submit environment
+
+In this mode, you could launch applications directly to the cluster. Scala application need to be compiled into Java jars in order to be launched. So as precondition is necessary setting up an Scala compiler like sbt.
+
+```sh
+echo "deb https://dl.bintray.com/sbt/debian /" | sudo tee -a /etc/apt/sources.list.d/sbt.list
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 2EE0EA64E40A89B84B2DF73499E82A75642AC823
+sudo apt-get update
+sudo apt-get install sbt
 ```

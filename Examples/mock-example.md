@@ -21,19 +21,19 @@ Defined constant COLUMNS synthetize the structure of the CSV file [mock_data.csv
 
 This file was generated with online freemium tool [Mockaroo](http://www.mockaroo.com/) which is able to generate ramdom values into CSV format with several avalaible types.
 
-We choose a set of frequently used types:
+I've choosed a set of frequently used types:
 
-+ **id**
-+ **first_name**
-+ **last_name**
-+ **email**
-+ **gender**
-+ **ip_address**
-+ **probability**
-+ **color**
-+ **smoker_bool**
-+ **drinker**
-+ **language**
-+ **image**
++ **id** simply a record autoincremental id
++ **first_name** first name of a record person
++ **last_name** last name of a record person
++ **email** a fake but well formed email
++ **gender** "Male" or "Female" gender
++ **ip_address** an x.x.x.x IPv4 formatted field
++ **probability** classify based on Binomial distribution
++ **color** simple color in order to cathegorize (ramdomly) records
++ **smoker_bool** smoker, true or false
++ **drinker**  alcoholic habits frequence: Never, Once, Seldom, Often, Daily, Weekly, Monthly, Yearly
++ **language** mother tongue: German, English, Spanish
++ **image** a fake image URL with different sizes
 
-
+[More details](https://www.mockaroo.com/b085ea10)

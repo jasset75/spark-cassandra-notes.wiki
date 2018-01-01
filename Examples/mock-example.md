@@ -23,17 +23,17 @@ This file was generated with online freemium tool [Mockaroo](http://www.mockaroo
 
 We choose a set of frequently used types:
 
-+ *id*
-+ *first_name*
-+ *last_name*
-+ *email*
-+ *gender*
-+ *ip_address*
-+ *probability*
-+ *color*
-+ *smoker_bool*
-+ *drinker*
-+ *language*
-+ *image*
++ **id**
++ **first_name**
++ **last_name**
++ **email**
++ **gender**
++ **ip_address**
++ **probability**
++ **color**
++ **smoker_bool**
++ **drinker**
++ **language**
++ **image**
 
 

@@ -86,8 +86,9 @@ $ cp ~/spark-cassandra-connector/spark-cassandra-connector/target/full/scala-2.1
 ```
 
 > if shell is running, stop it
-spark-shell --jars $SPARK_HOME/jars/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar
-
+```sh
+$ spark-shell --jars $SPARK_HOME/jars/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar
+```
 ```scala
 sc.stop
 import com.datastax.spark.connector._

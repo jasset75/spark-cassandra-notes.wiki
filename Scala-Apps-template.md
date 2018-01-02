@@ -1,6 +1,6 @@
 # Scala Apps Template
 
-A possible template of [directories](http://www.scala-sbt.org/1.x/docs/Directories.html) with a particular structure and the files to compile Scala applications. This project would be submitting as application into a Spark Cluster by spark-submit. To do this, a compiler like sbt is necessary to build jars which could be submitted. 
+A possible template of [directories](http://www.scala-sbt.org/1.x/docs/Directories.html) with a particular structure and files to compile Scala applications. This project would be submitting as application into a Spark Cluster by spark-submit. To do this, a compiler like sbt is necessary to build jars which could be submitted. 
 
 Folder tree:
 ```

@@ -1,6 +1,6 @@
 # Scala Apps Template
 
-A possible template of [directories](http://www.scala-sbt.org/1.x/docs/Directories.html) a files to compile Scala applications. This project would be submitting as application into a Spark Cluster by spark-submit. To do this, a compiler like sbt is necessary building jars which could be submitted. 
+A possible template of [directories](http://www.scala-sbt.org/1.x/docs/Directories.html) a files to compile Scala applications. This project would be submitting as application into a Spark Cluster by spark-submit. To do this, a compiler like sbt is necessary to build jars which could be submitted. 
 
 Tree folder:
 ```
@@ -28,7 +28,7 @@ scalaVersion := <scala_app_version>
 // spark version which fit with the app
 val sparkVersion = <spark_version>
 // dependencies i.e.: Spark-Cassandra Connector
-unmanagedJars in Compile += file("lib/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar")
+unmanagedJars in Compile += file("lib/spark-cassandra-connector.jar")
 
 resolvers ++= Seq(
   "apache-snapshots" at "http://repository.apache.org/snapshots/"

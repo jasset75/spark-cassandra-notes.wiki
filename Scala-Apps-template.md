@@ -1,6 +1,6 @@
 # Scala Apps Template
 
-A possible template of [directory structure](http://www.scala-sbt.org/1.x/docs/Directories.html) to compile Scala projects. This project would be submitting as application into a Spark Cluster by spark-submit. To do this, a compiler like sbt is necessary building jars which could be submitted. 
+A possible template of [directories](http://www.scala-sbt.org/1.x/docs/Directories.html) a files to compile Scala applications. This project would be submitting as application into a Spark Cluster by spark-submit. To do this, a compiler like sbt is necessary building jars which could be submitted. 
 
 Tree folder:
 ```
@@ -13,9 +13,33 @@ Tree folder:
 |        |... (i.e: .scala files)
 |--target (compilation results)
 |--built.sbt (sbt configuration)
-
 ```
 
 - At root folder we have built.sbt with configuration stuff about sbt project compilation.
 - Below **src->main->scala** we could deploy Scala Scripts which are part of the project
-- lib folder is used to place unmanaged jars for dependencies[^](managed dependencies can be declared into built.sbt)
+- lib folder is used to place unmanaged jars for dependencies (managed dependencies can be declared into built.sbt)
+- built.sbt is under sbt configuration resides
+```scala
+name := <app_name>
+version := <app_version>
+
+scalaVersion := <scala_app_version>
+
+// spark version which fit with the app
+val sparkVersion = <spark_version>
+// dependencies i.e.: Spark-Cassandra Connector
+unmanagedJars in Compile += file("lib/spark-cassandra-connector-assembly-2.0.5-86-ge36c048.jar")
+
+resolvers ++= Seq(
+  "apache-snapshots" at "http://repository.apache.org/snapshots/"
+)
+
+// managed dependencies
+libraryDependencies ++= Seq(
+  "org.apache.spark" %% "spark-core" % sparkVersion,
+  "org.apache.spark" %% "spark-sql" % sparkVersion,
+  "org.apache.spark" %% "spark-mllib" % sparkVersion,
+  "org.apache.spark" %% "spark-streaming" % sparkVersion,
+  "org.apache.spark" %% "spark-hive" % sparkVersion
+)
+```

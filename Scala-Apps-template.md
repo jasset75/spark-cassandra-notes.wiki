@@ -27,14 +27,14 @@ scalaVersion := <scala_app_version>
 
 // spark version which fit with the app
 val sparkVersion = <spark_version>
-// dependencies i.e.: Spark-Cassandra Connector
+// external dependencies i.e.: Spark-Cassandra Connector
 unmanagedJars in Compile += file("lib/spark-cassandra-connector.jar")
 
 resolvers ++= Seq(
   "apache-snapshots" at "http://repository.apache.org/snapshots/"
 )
 
-// managed dependencies
+// managed dependencies (ivy, maven, etc.)
 libraryDependencies ++= Seq(
   "org.apache.spark" %% "spark-core" % sparkVersion,
   "org.apache.spark" %% "spark-sql" % sparkVersion,

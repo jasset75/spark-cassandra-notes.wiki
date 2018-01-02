@@ -18,7 +18,7 @@ Tree folder:
 - At root folder we have built.sbt with configuration stuff about sbt project compilation.
 - Below **src->main->scala** we could deploy Scala Scripts which are part of the project
 - lib folder is used to place unmanaged jars for dependencies (managed dependencies can be declared into built.sbt)
-- built.sbt is under sbt configuration resides
+- built.sbt is under sbt configuration resides:
 ```scala
 name := <app_name>
 version := <app_version>

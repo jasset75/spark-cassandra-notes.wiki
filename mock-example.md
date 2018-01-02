@@ -18,20 +18,20 @@ COLUMNS = ['id','first_name','last_name','email','gender','ip_address','probabil
 
 Defined constant COLUMNS synthetize the structure of the CSV file [mock_data.csv](https://github.com/jasset75/spark-cassandra-notes/examples/mock-example/py-upload/data/mock-data.csv)
 
-This file was generated with online freemium tool [Mockaroo](http://www.mockaroo.com/) which is able to generate ramdom values into CSV format with several avalaible types.
+This file was generated with online freemium tool [Mockaroo](http://www.mockaroo.com/) which is able to generate ramdom values into CSV format with several avalaible types. The size of file is 1000 rows because this is the limit of free accounts in Mockaroo but enough for testing purpose.
 
 I've choosed a set of frequently used types:
 
-+ **id** simply a record autoincremental id
++ **id** simply a auto-incremental id
 + **first_name** first name of a record person
 + **last_name** last name of a record person
 + **email** a fake but well formed email
 + **gender** "Male" or "Female" gender
 + **ip_address** an x.x.x.x IPv4 formatted field
 + **probability** classify based on Binomial distribution
-+ **color** simple color in order to cathegorize (ramdomly) records
++ **color** simple color in order to categorize (ramdomly) records
 + **smoker_bool** smoker, true or false
-+ **drinker**  alcoholic habits frequence: Never, Once, Seldom, Often, Daily, Weekly, Monthly, Yearly
++ **drinker**  alcohol habits frequency: Never, Once, Seldom, Often, Daily, Weekly, Monthly, Yearly
 + **language** mother tongue: German, English, Spanish
 + **image** a fake image URL with different sizes
 
@@ -51,3 +51,17 @@ $ source $VIRTUALENVS_HOME/cassandra/bin/activate
 (cassandra) $ pip install -r requirements.txt
 (cassandra) $ python3 
 ``` 
+### 2. Scala application
+
+This example has an structure where we could see:
+
+* Config stuff
+* Extract data from Cassandra Table into RDD structure
+* Applying spark transformations and actions
+
+```sh
+$ examples/mock-example/sbt package
+$ spark-submit examples/mock-example/target/scala-2.11/mock-example_2.11-1.0.jar
+```
+
+The output of this test will be:

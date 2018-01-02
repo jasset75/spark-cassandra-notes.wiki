@@ -1,0 +1,1 @@
+A possible template to compile Scala projects which would be submitting into a Spark Cluster by spark-submit
